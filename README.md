@@ -1,2 +1,2 @@
 - 👋 Hi, I’m @ehzawad
-- 📫 How to reach me : ehzawad@gmail.com
+- 📫 How to reach me : @ehzawad
