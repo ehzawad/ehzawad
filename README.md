@@ -1,6 +1,6 @@
 ## Hi, I'm Emrul Hasan Zawad
 
-**AI Engineer / FDE** · Agent harnesses, post-training & speech AI · Dhaka, Bangladesh
+**AI Engineer (FDE)** · Agent harnesses, post-training & speech AI · Dhaka, Bangladesh
 
 AI/ML engineer with 5+ years of experience working directly with government, banking, and enterprise clients. I gather requirements on site, build and deploy AI systems in the client’s environment, train their teams to use them, and stay on for support. Most of my work is in speech recognition, LLM fine-tuning, and agents. I'm currently a Machine Learning Engineer at Genweb2.
 
@@ -25,8 +25,5 @@ AI/ML engineer with 5+ years of experience working directly with government, ban
 
 - Built council harnesses (antigravity-council, codex-council, [claude-coterie](https://github.com/ehzawad/claude-coterie)) where a Claude Code or Codex host runs CLI agents in parallel, each with its own role and permissions, in isolated git worktrees with self-checks.
 - Built a streaming voice gateway (ASR, LLM, TTS) over WebRTC and Asterisk, with barge-in and Redis sessions.
-
-### Publication
-N. A. Khan, **E. H. Zawad**, and R. M. Rahman. “[Bengali paper classification using ensemble machine learning algorithms](https://doi.org/10.1504/IJKESDP.2022.127625).” *International Journal of Knowledge Engineering and Soft Data Paradigms*, 7(2), 77–94, 2022.
 
 [Hugging Face](https://huggingface.co/ehzawad) · [LinkedIn](https://www.linkedin.com/in/ehzawad) · [ehza.me](https://ehza.me)
